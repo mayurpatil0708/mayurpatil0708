@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:030B12,50:7C3AED,100:00E5FF&height=220&section=header&text=MAYUR%20PATIL&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=DevOps%20%26%20Cloud%20Engineer&descAlignY=55&descSize=20&descColor=00E5FF" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:030B12,50:7C3AED,100:00E5FF&height=220&section=header&text=MAYUR%20PATIL&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=DevOps%20%C2%B7%20Cloud%20Engineer&descAlignY=55&descSize=20&descColor=00E5FF" width="100%" alt="header"/>
 
 <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&height=45&lines=DevOps+Engineer;Cloud+Architect;AWS+Infrastructure+Engineer;CI%2FCD+Automation+Specialist;Kubernetes+Engineer;Linux+Administrator" alt="typing"/>
 
