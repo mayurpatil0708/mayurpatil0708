@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 368 34" width="368" height="34" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="sp-title sp-desc">
+  <title id="sp-title">Technical specialisations</title>
+  <desc id="sp-desc">AWS Infrastructure &amp; Terraform, CI/CD Automation &amp; GitOps, and Kubernetes &amp; DevSecOps.</desc>
+  <defs>
+    <linearGradient id="pill-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F1B2D"/>
+      <stop offset="100%" stop-color="#081321"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .line {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 16.5px;
+      font-weight: 500;
+      fill: #22D3EE;
+      text-anchor: middle;
+    }
+    .p1 { opacity: 1; animation: cycle1 15s ease-in-out infinite; }
+    .p2 { opacity: 0; animation: cycle2 15s ease-in-out infinite; }
+    .p3 { opacity: 0; animation: cycle3 15s ease-in-out infinite; }
+    @keyframes cycle1 {
+      0%, 28% { opacity: 1; }
+      33%, 95% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+    @keyframes cycle2 {
+      0%, 30% { opacity: 0; }
+      35%, 61% { opacity: 1; }
+      66%, 100% { opacity: 0; }
+    }
+    @keyframes cycle3 {
+      0%, 63% { opacity: 0; }
+      68%, 94% { opacity: 1; }
+      99%, 100% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .p1 { animation: none; opacity: 1; }
+      .p2, .p3 { animation: none; opacity: 0; }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="367" height="33" rx="7" fill="url(#pill-bg)" stroke="#2B4159" stroke-width="1"/>
+  <text x="184" y="22.5" class="line p1" opacity="1">AWS Infrastructure &amp; Terraform</text>
+  <text x="184" y="22.5" class="line p2" opacity="0">CI/CD Automation &amp; GitOps</text>
+  <text x="184" y="22.5" class="line p3" opacity="0">Kubernetes &amp; DevSecOps</text>
+</svg>

@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 184" width="880" height="184" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">Mayur Patil — DevOps &amp; Cloud Engineer</title>
+  <desc id="banner-desc">Minimal dark navy cloud infrastructure portfolio banner featuring Mayur Patil, DevOps &amp; Cloud Engineer, framed by balanced Multi-AZ VPC and Kubernetes cluster topologies.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030B12"/>
+      <stop offset="52%" stop-color="#081321"/>
+      <stop offset="100%" stop-color="#0F1B2D"/>
+    </linearGradient>
+
+    <linearGradient id="frame-border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.36"/>
+      <stop offset="28%" stop-color="#2B4159" stop-opacity="1"/>
+      <stop offset="72%" stop-color="#2B4159" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.36"/>
+    </linearGradient>
+
+    <linearGradient id="top-sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="24%" stop-color="#22D3EE" stop-opacity="0.36"/>
+      <stop offset="50%" stop-color="#94A3B8" stop-opacity="0.24"/>
+      <stop offset="76%" stop-color="#8B5CF6" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="glow-left" cx="10%" cy="26%" r="36%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.14"/>
+      <stop offset="60%" stop-color="#22D3EE" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glow-right" cx="90%" cy="76%" r="34%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.14"/>
+      <stop offset="60%" stop-color="#8B5CF6" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="accent-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.65"/>
+    </linearGradient>
+
+    <linearGradient id="grid-fade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.8"/>
+      <stop offset="18%" stop-color="#FFFFFF" stop-opacity="0.4"/>
+      <stop offset="28%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="72%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="82%" stop-color="#FFFFFF" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.8"/>
+    </linearGradient>
+
+    <pattern id="dot-grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.85" fill="#94A3B8" fill-opacity="0.24"/>
+    </pattern>
+
+    <mask id="grid-mask">
+      <rect x="0" y="0" width="880" height="184" fill="url(#grid-fade)"/>
+    </mask>
+
+    <clipPath id="frame-clip">
+      <rect x="1" y="1" width="878" height="182" rx="13.5"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame-clip)">
+    <!-- Base dark navy surface and restrained edge illumination -->
+    <rect x="0" y="0" width="880" height="184" fill="url(#bg)"/>
+    <rect x="0" y="0" width="880" height="184" fill="url(#glow-left)"/>
+    <rect x="0" y="0" width="880" height="184" fill="url(#glow-right)"/>
+    <rect x="0" y="0" width="880" height="184" fill="url(#dot-grid)" mask="url(#grid-mask)"/>
+
+    <!-- Left flank: Multi-AZ cloud VPC & load-balancer routing (ends at x=204) -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Outer VPC dashed boundary -->
+      <rect x="26" y="28" width="102" height="128" rx="8" stroke="#2B4159" stroke-width="1" stroke-dasharray="4 4" opacity="0.85"/>
+
+      <!-- Edge ingress rails -->
+      <path d="M 0 60 H 38" stroke="#22D3EE" stroke-width="1" opacity="0.24"/>
+      <path d="M 0 124 H 38" stroke="#94A3B8" stroke-width="1" opacity="0.14"/>
+
+      <!-- AZ-1 subnet -->
+      <rect x="38" y="40" width="78" height="40" rx="5" fill="#0B1626" fill-opacity="0.65" stroke="#2B4159" stroke-width="1"/>
+      <rect x="47" y="53" width="14" height="14" rx="3" stroke="#22D3EE" stroke-width="1" opacity="0.36"/>
+      <rect x="70" y="53" width="14" height="14" rx="3" stroke="#94A3B8" stroke-width="1" opacity="0.24"/>
+      <rect x="93" y="53" width="14" height="14" rx="3" stroke="#94A3B8" stroke-width="1" opacity="0.24"/>
+      <path d="M 61 60 H 70 M 84 60 H 93" stroke="#94A3B8" stroke-width="1" opacity="0.24"/>
+
+      <!-- AZ-2 subnet -->
+      <rect x="38" y="104" width="78" height="40" rx="5" fill="#0B1626" fill-opacity="0.65" stroke="#2B4159" stroke-width="1"/>
+      <rect x="47" y="117" width="14" height="14" rx="3" stroke="#94A3B8" stroke-width="1" opacity="0.24"/>
+      <rect x="70" y="117" width="14" height="14" rx="3" stroke="#22D3EE" stroke-width="1" opacity="0.24"/>
+      <circle cx="100" cy="124" r="7" stroke="#94A3B8" stroke-width="1" opacity="0.24"/>
+      <path d="M 61 124 H 70 M 84 124 H 93" stroke="#94A3B8" stroke-width="1" opacity="0.24"/>
+
+      <!-- Inter-AZ sync link -->
+      <path d="M 77 80 V 104" stroke="#22D3EE" stroke-width="1" stroke-dasharray="2 3" opacity="0.24"/>
+
+      <!-- Anchored routing from subnets to diamond gateway -->
+      <path d="M 116 60 H 140 L 154 74 V 82" stroke="#22D3EE" stroke-width="1" opacity="0.24"/>
+      <path d="M 116 124 H 140 L 154 110 V 102" stroke="#94A3B8" stroke-width="1" opacity="0.14"/>
+
+      <!-- Anchored outbound routes from gateway -->
+      <path d="M 164 92 H 180 L 191 81 H 202" stroke="#22D3EE" stroke-width="1" opacity="0.24"/>
+      <path d="M 164 92 H 180 L 191 103 H 200" stroke="#94A3B8" stroke-width="1" opacity="0.14"/>
+      <path d="M 154 82 L 172 64 H 192" stroke="#94A3B8" stroke-width="1" opacity="0.14"/>
+      <path d="M 154 102 L 172 120 H 186" stroke="#8B5CF6" stroke-width="1" opacity="0.24"/>
+
+      <!-- Diamond gateway / load-balancer node -->
+      <path d="M 154 82 L 164 92 L 154 102 L 144 92 Z" fill="#0B1626" stroke="#22D3EE" stroke-width="1.2" opacity="0.36"/>
+      <circle cx="154" cy="92" r="2.2" fill="#22D3EE" opacity="0.45"/>
+
+      <!-- Terminal endpoint nodes -->
+      <circle cx="192" cy="64" r="2.2" fill="#94A3B8" opacity="0.24"/>
+      <circle cx="202" cy="81" r="2.2" fill="#22D3EE" opacity="0.36"/>
+      <circle cx="200" cy="103" r="2" fill="#94A3B8" opacity="0.24"/>
+      <circle cx="186" cy="120" r="2.4" fill="#8B5CF6" opacity="0.36"/>
+    </g>
+
+    <!-- Right flank: Kubernetes control plane & GitOps mesh (starts at x=676) -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Balanced filled orbital backdrop to match left flank visual weight -->
+      <circle cx="776" cy="92" r="60" fill="#0B1626" fill-opacity="0.38" stroke="#2B4159" stroke-width="1" stroke-dasharray="4 4" opacity="0.85"/>
+      <circle cx="776" cy="92" r="42" stroke="#2B4159" stroke-width="1" opacity="0.65"/>
+
+      <!-- Edge telemetry / GitOps rails -->
+      <path d="M 841 58 H 880" stroke="#8B5CF6" stroke-width="1" opacity="0.24"/>
+      <path d="M 841 126 H 880" stroke="#22D3EE" stroke-width="1" opacity="0.24"/>
+
+      <!-- Anchored inward connector traces (connected directly to cluster nodes & hex) -->
+      <path d="M 708 58 H 694 L 684 68 H 676" stroke="#94A3B8" stroke-width="1" opacity="0.14"/>
+      <path d="M 708 126 H 694 L 684 116 H 678" stroke="#22D3EE" stroke-width="1" opacity="0.24"/>
+      <path d="M 756 92 H 686" stroke="#94A3B8" stroke-width="1" opacity="0.14"/>
+
+      <!-- Control-plane to worker mesh links -->
+      <path d="M 761 79 L 722 58" stroke="#22D3EE" stroke-width="1" opacity="0.24"/>
+      <path d="M 761 105 L 722 126" stroke="#94A3B8" stroke-width="1" opacity="0.24"/>
+      <path d="M 792 80 L 828 58" stroke="#8B5CF6" stroke-width="1" opacity="0.24"/>
+      <path d="M 792 104 L 828 126" stroke="#22D3EE" stroke-width="1" opacity="0.24"/>
+
+      <!-- Control-plane hexagon node -->
+      <polygon points="776,71 794,81.5 794,102.5 776,113 758,102.5 758,81.5" fill="#0B1626" stroke="#22D3EE" stroke-width="1.2" opacity="0.36"/>
+      <circle cx="776" cy="92" r="6" stroke="#22D3EE" stroke-width="1" opacity="0.36"/>
+      <circle cx="776" cy="92" r="2.2" fill="#22D3EE" opacity="0.45"/>
+
+      <!-- Worker cluster nodes -->
+      <rect x="708" y="50" width="15" height="15" rx="4" fill="#0B1626" stroke="#22D3EE" stroke-width="1" opacity="0.36"/>
+      <circle cx="715.5" cy="57.5" r="2" fill="#22D3EE" opacity="0.36"/>
+
+      <rect x="708" y="119" width="15" height="15" rx="4" fill="#0B1626" stroke="#94A3B8" stroke-width="1" opacity="0.24"/>
+      <circle cx="715.5" cy="126.5" r="2" fill="#94A3B8" opacity="0.36"/>
+
+      <circle cx="834" cy="58" r="7" fill="#0B1626" stroke="#8B5CF6" stroke-width="1" opacity="0.36"/>
+      <circle cx="834" cy="58" r="2.2" fill="#8B5CF6" opacity="0.45"/>
+
+      <circle cx="834" cy="126" r="7" fill="#0B1626" stroke="#22D3EE" stroke-width="1" opacity="0.36"/>
+      <circle cx="834" cy="126" r="2.2" fill="#22D3EE" opacity="0.36"/>
+
+      <!-- Terminal endpoint nodes -->
+      <circle cx="676" cy="68" r="2" fill="#94A3B8" opacity="0.24"/>
+      <circle cx="678" cy="116" r="2.2" fill="#22D3EE" opacity="0.36"/>
+      <circle cx="686" cy="92" r="2" fill="#94A3B8" opacity="0.24"/>
+    </g>
+
+    <!-- Machined top hairline sheen -->
+    <rect x="48" y="1" width="784" height="1.5" fill="url(#top-sheen)"/>
+  </g>
+
+  <!-- Crisp outer border aligned with clip path -->
+  <rect x="0.5" y="0.5" width="879" height="183" rx="14" fill="none" stroke="url(#frame-border)" stroke-width="1"/>
+
+  <!-- Centered identity typography -->
+  <text x="440" y="88" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="3.5" fill="#F8FAFC">MAYUR PATIL</text>
+  <rect x="416" y="103" width="48" height="2" rx="1" fill="url(#accent-bar)"/>
+  <text x="440" y="137" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="27" font-weight="500" letter-spacing="0.4" fill="#CBD5E1">DevOps &amp; Cloud Engineer</text>
+</svg>

@@ -1,16 +1,24 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:030B12,50:7C3AED,100:00E5FF&height=220&section=header&text=MAYUR%20PATIL&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=DevOps%20%C2%B7%20Cloud%20Engineer&descAlignY=55&descSize=20&descColor=00E5FF" width="100%" alt="header"/>
+<img src="assets/profile/banner.svg" alt="Mayur Patil — DevOps &amp; Cloud Engineer" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&height=45&lines=DevOps+Engineer;Cloud+Architect;AWS+Infrastructure+Engineer;CI%2FCD+Automation+Specialist;Kubernetes+Engineer;Linux+Administrator" alt="typing"/>
+<img src="assets/profile/specialisations.svg" alt="Specialisations: AWS Infrastructure &amp; Terraform, CI/CD Automation &amp; GitOps, Kubernetes &amp; DevSecOps" width="368" height="34" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mayur-patil-a0bb5125a) [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:themayurbhagwatpatil@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mayurpatil0708)
+<p align="center">
+  <a href="https://linkedin.com/in/mayur-patil-a0bb5125a"><img src="assets/profile/btn-linkedin.svg" alt="LinkedIn — Mayur Patil" width="106" height="34" /></a>
+  <a href="mailto:themayurbhagwatpatil@gmail.com"><img src="assets/profile/btn-gmail.svg" alt="Gmail — themayurbhagwatpatil@gmail.com" width="92" height="34" /></a>
+  <a href="https://github.com/mayurpatil0708"><img src="assets/profile/btn-github.svg" alt="GitHub — mayurpatil0708" width="96" height="34" /></a>
+</p>
 
-![Profile Views](https://komarev.com/ghpvc/?username=mayurpatil0708&label=PROFILE+VIEWS&color=00E5FF&style=for-the-badge)
+<p align="center">
+  <img src="assets/profile/metric-deploy-time.svg" alt="~75% shorter deployment time (~20 min to 5 min)" width="188" height="84" />
+  <img src="assets/profile/metric-manual-effort.svg" alt="70% less manual effort (DevSecOps pipeline)" width="188" height="84" />
+  <img src="assets/profile/metric-credentials.svg" alt="3 credentials (Oracle, AWS, Postman)" width="188" height="84" />
+</p>
 
-<br/>
-
-![Faster Deploys](https://img.shields.io/badge/⚡_Faster_Deploys-75%25-00E5FF?style=for-the-badge&labelColor=030B12) ![Less Manual Work](https://img.shields.io/badge/🤖_Less_Manual_Work-70%25-7C3AED?style=for-the-badge&labelColor=030B12) ![Certifications](https://img.shields.io/badge/🎓_Certifications-3-00FF9D?style=for-the-badge&labelColor=030B12)
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=mayurpatil0708&amp;label=Profile+Views&amp;color=24364B&amp;style=flat" alt="Profile views counter for mayurpatil0708" />
+</p>
 
 </div>
 
@@ -18,11 +26,13 @@
 
 ## 01 · About Me
 
-I'm a DevOps & Cloud Engineer, recently graduated in B.E. Information Technology from Sinhgad College of Engineering, Pune, with a CGPA of 7.45/10. I've directed my passion for cloud systems into real-world DevOps pipelines — from architecting multi-AZ AWS infrastructure to implementing full GitOps workflows with Argo CD.
+I build and automate cloud infrastructure on **AWS**, using **Terraform** for provisioning, **Kubernetes** for container orchestration, and **Jenkins and Argo CD** for automated delivery.
 
-I build systems that are secure, observable, and production-ready.
+My projects focus on multi-AZ architectures, DevSecOps pipelines, GitOps deployments, and observability. I graduated in 2026 with a **B.E. in Information Technology** from Sinhgad College of Engineering, Pune, with a CGPA of **7.45/10**.
 
-> **My philosophy:** automate everything, monitor aggressively, deploy fearlessly.
+> **Engineering philosophy**
+>
+> Automate everything. Monitor aggressively. Deploy fearlessly.
 
 ```bash
 $ cat profile.yaml
