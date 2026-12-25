@@ -1,19 +1,23 @@
 <div align="center">
 
-<img src="assets/profile/banner.svg" alt="Mayur Patil — DevOps &amp; Cloud Engineer" width="100%" />
-
-<img src="assets/profile/specialisations.svg" alt="Specialisations: AWS Infrastructure &amp; Terraform, CI/CD Automation &amp; GitOps, Kubernetes &amp; DevSecOps" width="368" height="34" />
-
 <p align="center">
-  <a href="https://linkedin.com/in/mayur-patil-a0bb5125a"><img src="assets/profile/btn-linkedin.svg" alt="LinkedIn — Mayur Patil" width="106" height="34" /></a>
-  <a href="mailto:themayurbhagwatpatil@gmail.com"><img src="assets/profile/btn-gmail.svg" alt="Gmail — themayurbhagwatpatil@gmail.com" width="92" height="34" /></a>
-  <a href="https://github.com/mayurpatil0708"><img src="assets/profile/btn-github.svg" alt="GitHub — mayurpatil0708" width="96" height="34" /></a>
+  <img src="assets/profile/banner.svg" alt="Mayur Patil — DevOps &amp; Cloud Engineer" width="100%" />
 </p>
 
 <p align="center">
-  <img src="assets/profile/metric-deploy-time.svg" alt="~75% shorter deployment time (~20 min to 5 min)" width="188" height="84" />
-  <img src="assets/profile/metric-manual-effort.svg" alt="70% less manual effort (DevSecOps pipeline)" width="188" height="84" />
-  <img src="assets/profile/metric-credentials.svg" alt="3 credentials (Oracle, AWS, Postman)" width="188" height="84" />
+  <img src="assets/profile/specialisations.svg" alt="Specialisations: AWS Infrastructure &amp; Terraform, CI/CD Automation &amp; GitOps, Kubernetes &amp; DevSecOps" width="356" height="30" />
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/mayur-patil-a0bb5125a"><img src="assets/profile/btn-linkedin.svg" alt="LinkedIn — Mayur Patil" width="109" height="34" /></a>
+  <a href="mailto:themayurbhagwatpatil@gmail.com"><img src="assets/profile/btn-gmail.svg" alt="Gmail — themayurbhagwatpatil@gmail.com" width="92" height="34" /></a>
+  <a href="https://github.com/mayurpatil0708"><img src="assets/profile/btn-github.svg" alt="GitHub — mayurpatil0708" width="99" height="34" /></a>
+</p>
+
+<p align="center">
+  <img src="assets/profile/metric-deploy-time.svg" alt="~75% shorter deployment time (~20 min to 5 min)" width="188" height="74" />
+  <img src="assets/profile/metric-manual-effort.svg" alt="70% less manual deployment effort (DevSecOps pipeline)" width="188" height="74" />
+  <img src="assets/profile/metric-credentials.svg" alt="3 credentials (Oracle, AWS, Postman)" width="188" height="74" />
 </p>
 
 <p align="center">
@@ -26,9 +30,11 @@
 
 ## 01 · About Me
 
-I build and automate cloud infrastructure on **AWS**, using **Terraform** for provisioning, **Kubernetes** for container orchestration, and **Jenkins and Argo CD** for automated delivery.
+I build and automate cloud infrastructure on **AWS**. I use **Terraform** to provision infrastructure, **Kubernetes** to orchestrate containers, and **Jenkins and Argo CD** to automate application delivery.
 
-My projects focus on multi-AZ architectures, DevSecOps pipelines, GitOps deployments, and observability. I graduated in 2026 with a **B.E. in Information Technology** from Sinhgad College of Engineering, Pune, with a CGPA of **7.45/10**.
+My projects focus on multi-AZ architectures, secure CI/CD pipelines, GitOps deployments, and infrastructure monitoring with **Prometheus and Grafana**.
+
+I graduated in 2026 with a **B.E. in Information Technology** from Sinhgad College of Engineering, Pune, with a CGPA of **7.45/10**.
 
 > **Engineering philosophy**
 >

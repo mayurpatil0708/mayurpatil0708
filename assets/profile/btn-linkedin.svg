@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 106 34" width="106" height="34" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="li-title li-desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 109 34" width="109" height="34" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="li-title li-desc">
   <title id="li-title">LinkedIn — Mayur Patil</title>
   <desc id="li-desc">Opens Mayur Patil's LinkedIn profile.</desc>
   <defs>
     <linearGradient id="btn-bg" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#0F1B2D"/>
-      <stop offset="100%" stop-color="#081321"/>
+      <stop offset="100%" stop-color="#071322"/>
     </linearGradient>
   </defs>
-  <rect x="3" y="0.5" width="100" height="33" rx="7" fill="url(#btn-bg)" stroke="#22D3EE" stroke-opacity="0.5" stroke-width="1"/>
-  <g transform="translate(16.5, 9.5)" fill="#22D3EE">
+  <rect x="3" y="0.5" width="103" height="33" rx="7" fill="url(#btn-bg)" stroke="#22D3EE" stroke-opacity="0.5" stroke-width="1"/>
+  <g transform="translate(17.5, 9.5)" fill="#22D3EE">
     <path d="M12.75 0H2.25C1.01 0 0 1.01 0 2.25v10.5C0 13.99 1.01 15 2.25 15h10.5c1.24 0 2.25-1.01 2.25-2.25V2.25C15 1.01 13.99 0 12.75 0zM4.5 12.75H2.25V5.63H4.5v7.12zM3.38 4.61c-.73 0-1.31-.58-1.31-1.31 0-.72.58-1.31 1.31-1.31.72 0 1.31.59 1.31 1.31 0 .73-.59 1.31-1.31 1.31zm9.37 8.14H10.5V9.28c0-.83-.02-1.89-1.15-1.89-1.15 0-1.33.9-1.33 1.83v3.53H5.78V5.63h2.15v.97h.03c.3-.56 1.03-1.16 2.13-1.16 2.28 0 2.66 1.5 2.66 3.45v3.86z"/>
   </g>
-  <text x="38.5" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13" font-weight="500" fill="#F8FAFC">LinkedIn</text>
+  <text x="39.5" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13" font-weight="500" fill="#F8FAFC">LinkedIn</text>
 </svg>
